@@ -1,0 +1,1 @@
+{"title": "Excalidraw", "description": "A virtual whiteboard for sketching hand-drawn-looking diagrams. Drawings stay in your browser; export them as images or files.", "category": "Productivity", "homepage": "https://excalidraw.com", "service": "excalidraw", "port": 80, "memoryMb": 10, "diskMb": 100}

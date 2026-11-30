@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Project OWN community apps</title>
+<meta name="description" content="Docker app templates for Project OWN (Open Web Node), added by its community.">
+<style>
+:root { color-scheme: light dark; --bg: #f2efe7; --ink: #16150f; --mute: #6b6759; --line: #d9d4c5; --card: #fbf9f3; --signal: #e2492f; }
+@media (prefers-color-scheme: dark) { :root { --bg: #15140f; --ink: #f2efe7; --mute: #a29d8c; --line: #34322a; --card: #1c1b15; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.55 system-ui, "Segoe UI", sans-serif; }
+main { width: min(1040px, 100% - 32px); margin: 0 auto; padding: 48px 0; }
+h1 { font-size: clamp(30px, 5vw, 46px); line-height: 1.05; margin: 0 0 12px; letter-spacing: -.02em; }
+p.lede { color: var(--mute); max-width: 62ch; margin: 0 0 28px; }
+a { color: var(--signal); }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr)); gap: 14px; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 18px; }
+.card h2 { font-size: 18px; margin: 0 0 6px; }
+.card p { margin: 0 0 10px; font-size: 15px; }
+.meta { color: var(--mute); font-size: 13.5px; }
+code { font: 14px ui-monospace, Consolas, monospace; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Community apps for Project OWN</h1>
+  <p class="lede">Docker app templates for <a href="https://github.com/zaimzamzuri/project-own">Project OWN (Open Web Node)</a>, added by its community. Install them from the panel's Apps page; Project OWN checks each one on your server before it runs. <a href="https://github.com/zaimzamzuri/own-community-apps">Add an app</a> with a pull request. The catalogue itself is <a href="index.json"><code>index.json</code></a>.</p>
+  <div class="grid" id="apps"></div>
+</main>
+<script>
+fetch('index.json').then(function (r) { return r.json(); }).then(function (d) {
+  var box = document.getElementById('apps');
+  d.apps.forEach(function (a) {
+    var c = document.createElement('div'); c.className = 'card';
+    var h = document.createElement('h2'); h.textContent = a.title;
+    var p = document.createElement('p'); p.textContent = a.description;
+    var m = document.createElement('div'); m.className = 'meta';
+    m.textContent = (a.category || 'App') + (a.memoryMb ? ' · about ' + a.memoryMb + ' MB of memory' : '');
+    if (a.homepage) { var l = document.createElement('a'); l.href = a.homepage; l.textContent = ' · website'; l.rel = 'noopener noreferrer'; m.appendChild(l); }
+    c.append(h, p, m); box.appendChild(c);
+  });
+});
+</script>
+</body>
+</html>

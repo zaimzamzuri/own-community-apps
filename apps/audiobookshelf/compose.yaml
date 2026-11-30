@@ -1,0 +1,5 @@
+services:
+  audiobookshelf:
+    image: advplyr/audiobookshelf:2.38.0
+    restart: unless-stopped
+    volumes: ["./config:/config", "./metadata:/metadata", "./audiobooks:/audiobooks", "./podcasts:/podcasts"]

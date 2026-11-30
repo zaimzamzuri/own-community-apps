@@ -1,0 +1,6 @@
+services:
+  ntfy:
+    image: binwiederhier/ntfy:v2.38.3
+    restart: unless-stopped
+    command: ["serve"]
+    volumes: ["./cache:/var/cache/ntfy", "./etc:/etc/ntfy"]

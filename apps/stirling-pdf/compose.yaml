@@ -1,0 +1,7 @@
+services:
+  stirling-pdf:
+    image: stirlingtools/stirling-pdf:3.5.0
+    restart: unless-stopped
+    environment:
+      SECURITY_ENABLELOGIN: "false"
+    volumes: ["./configs:/configs"]

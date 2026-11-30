@@ -1,0 +1,1 @@
+{"title": "Gotify", "description": "A simple server for sending and receiving push messages, with an Android app and a REST API.", "category": "Tools", "homepage": "https://gotify.net", "service": "gotify", "port": 80, "memoryMb": 20, "diskMb": 50, "after": "Sign in as admin with the password admin, then change it at once (Users)."}

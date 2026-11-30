@@ -1,0 +1,1 @@
+{"title": "Stirling-PDF", "description": "Everything you do with PDFs, on your own server: merge, split, convert, compress, sign, OCR and more.", "category": "Productivity", "homepage": "https://www.stirlingpdf.com", "service": "stirling-pdf", "port": 8080, "memoryMb": 600, "diskMb": 1500}

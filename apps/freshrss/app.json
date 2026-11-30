@@ -1,0 +1,1 @@
+{"title": "FreshRSS", "description": "A fast, self-hosted RSS and Atom reader: follow sites and blogs without an algorithm, with mobile apps through its API.", "category": "Reading", "homepage": "https://freshrss.org", "service": "freshrss", "port": 80, "memoryMb": 40, "diskMb": 200, "after": "Open it and follow its installer (choose SQLite for the database)."}

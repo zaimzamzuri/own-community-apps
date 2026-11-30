@@ -1,0 +1,1 @@
+{"title": "Memos", "description": "A private, lightweight place for notes and quick thoughts, with Markdown, tags and a timeline.", "category": "Productivity", "homepage": "https://usememos.com", "service": "memos", "port": 5230, "memoryMb": 40, "diskMb": 100, "after": "Open it and sign up: the first account becomes the admin."}

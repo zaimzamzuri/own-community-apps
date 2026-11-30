@@ -1,0 +1,1 @@
+{"title": "PrivateBin", "description": "Share text and files that only the people with the link can read: encrypted in the browser, so the server never sees them.", "category": "Tools", "homepage": "https://privatebin.info", "service": "privatebin", "port": 8080, "memoryMb": 20, "diskMb": 50, "folders": {"data": 65534}}

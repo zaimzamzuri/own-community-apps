@@ -1,0 +1,6 @@
+services:
+  filebrowser:
+    image: filebrowser/filebrowser:v2.63.23
+    restart: unless-stopped
+    user: "1000:1000"
+    volumes: ["./files:/srv", "./database:/database", "./config:/config"]

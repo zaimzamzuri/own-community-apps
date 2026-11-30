@@ -1,0 +1,4 @@
+services:
+  excalidraw:
+    image: excalidraw/excalidraw:sha-4bfc5bb
+    restart: unless-stopped
