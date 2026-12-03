@@ -1,6 +1,6 @@
 # Project OWN community apps
 
-Docker app templates for [Project OWN (Open Web Node)](https://github.com/zaimzamzuri/project-own), added by its community. They appear on the panel's **Apps** page under **Community apps**, next to Project OWN's own catalogue. Browse them at **https://zaimzamzuri.github.io/own-community-apps/**.
+Docker app templates for [Project OWN (Open Web Node)](https://github.com/zaimzamzuri/project-own), added by its community. They appear on the panel's **Apps** page under **Community apps**, next to Project OWN's own catalogue. Browse them at **https://zaimzamzuri.my/own-community-apps/**.
 
 Project OWN hasn't checked these the way it checks its own catalogue, so they install as **your own apps**. Before one runs, Docker Compose reads it on your server and Project OWN holds it to strict rules (below). Every app gets its own address with HTTPS, listens only inside the server, and is backed up like any other app.
 
